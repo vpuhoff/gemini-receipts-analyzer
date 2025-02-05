@@ -9,6 +9,7 @@ requests = "*"
 grpcio = "*"
 diskcache = "*"
 pandas = "*"
+xlsxwriter = "*"
 
 [dev-packages]
 

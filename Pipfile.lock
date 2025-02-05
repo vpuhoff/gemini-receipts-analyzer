@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "b027337304966e004fcde219b2a6f74b2b12b606d89cae20125199e4a9e6c17c"
+            "sha256": "7985ce617fde94cf4157fcf621f08dff34c1dfd85a7aee0b7695a0b4bdddb11c"
         },
         "pipfile-spec": 6,
         "requires": {
@@ -651,6 +651,15 @@
             ],
             "markers": "python_version >= '3.9'",
             "version": "==2.3.0"
+        },
+        "xlsxwriter": {
+            "hashes": [
+                "sha256:272ce861e7fa5e82a4a6ebc24511f2cb952fde3461f6c6e1a1e81d3272db1471",
+                "sha256:befc7f92578a85fed261639fb6cde1fd51b79c5e854040847dde59d4317077dc"
+            ],
+            "index": "pypi",
+            "markers": "python_version >= '3.6'",
+            "version": "==3.2.2"
         }
     },
     "develop": {}
