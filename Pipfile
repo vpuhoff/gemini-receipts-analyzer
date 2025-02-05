@@ -7,6 +7,8 @@ name = "pypi"
 google-generativeai = "*"
 requests = "*"
 grpcio = "*"
+diskcache = "*"
+pandas = "*"
 
 [dev-packages]
 
